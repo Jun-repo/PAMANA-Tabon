@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 
-class FilePage extends StatefulWidget {
-  const FilePage({super.key});
+class RecentsPage extends StatefulWidget {
+  const RecentsPage({super.key});
 
   @override
-  State<FilePage> createState() => _FilePageState();
+  State<RecentsPage> createState() => _RecentsPageState();
 }
 
-class _FilePageState extends State<FilePage> {
+class _RecentsPageState extends State<RecentsPage> {
   // Lists
   final List<String> galleryList = [
     "NATIONAL ETHNOGRAPHIC",
@@ -28,10 +28,8 @@ class _FilePageState extends State<FilePage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        title: const Text("Files", style: TextStyle(color: Colors.white)),
-        backgroundColor: const Color.fromARGB(255, 110, 7, 7),
-      ),
+      backgroundColor: Colors.grey.shade300,
+
       body: Padding(
         padding: const EdgeInsets.all(16.0),
         child: Column(
